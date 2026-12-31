@@ -1,0 +1,268 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#header {
+    height: 80px;
+    background-color: #050505;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    border-bottom: 1px solid #222;
+}
+
+/* ORIGINAL LOGO - UNCHANGED */
+
+#logo {
+    display: flex;
+    align-items: center;
+    margin-right: 200px;
+    flex-shrink: 0;
+}
+
+#logo img {
+    height: 100px;
+}
+
+#logo h1 {
+    color: white;
+    position: relative;
+    right: 40px;
+    font-size: 50px;
+}
+
+#logo h1 span {
+    color: green;
+}
+
+/* BEFORE LOGIN */
+
+#links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+#links a {
+    color: white;
+    text-decoration: none;
+    font-size: 19px;
+    position: relative;
+}
+
+#links a:global(.active) {
+    color: #39ff14;
+    font-weight: bold;
+}
+
+#links a:global(.active)::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background-color: #39ff14;
+    bottom: -10px;
+    left: 0;
+    border-radius: 5px;
+}
+
+#btn {
+    display: flex;
+    gap: 30px;
+}
+
+#btn button {
+    height: 40px;
+    padding-left: 15px;
+    display: flex;
+    align-items: center;
+    width: 130px;
+    border: 2px solid green;
+    font-size: 18px;
+    font-weight: bold;
+    gap: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#btn a {
+    text-decoration: none;
+}
+
+#login {
+    background-color: white;
+    color: green;
+}
+
+#register {
+    background-color: green;
+    color: white;
+}
+
+/* AFTER LOGIN */
+
+.dashboardLinks {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    height: 80px;
+    flex: 1;
+    margin-left: 200px;
+}
+
+.dashboardLinks a {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative;
+    white-space: nowrap;
+}
+
+.dashboardLinks a:hover {
+    color: #39ff14;
+}
+
+.dashboardLinks a:global(.active) {
+    color: #39ff14;
+}
+
+.dashboardLinks a:global(.active)::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #39ff14;
+    box-shadow: 0 0 10px #39ff14;
+}
+
+
+
+.userActions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-shrink: 0;
+}
+
+.notification {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 20px;
+    position: relative;
+    cursor: pointer;
+}
+
+.notification span {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background: #39ff14;
+}
+
+.profileButton {
+    width: 43px;
+    height: 43px;
+    border: 1px solid #39ff14;
+    border-radius: 50%;
+    background: transparent;
+    color: #39ff14;
+    font-size: 19px;
+    cursor: pointer;
+}
+
+.profileButton:hover {
+    background: #17351b;
+}
+
+
+.userActions {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.profileButton {
+    background-color: transparent;
+    color: white;
+    border: 1px solid #39ff14;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.profileButton:hover {
+    background-color: #39ff14;
+    color: black;
+}
+
+.profileDropdown {
+    position: absolute;
+    top: 55px;
+    right: 0;
+    width: 280px;
+    padding: 20px;
+    background-color: #111;
+    color: white;
+    border: 1px solid #39ff14;
+    border-radius: 10px;
+    z-index: 100;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.profileDropdown h3 {
+    color: #39ff14;
+    margin-bottom: 18px;
+}
+
+.profileDetails {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.profileDetails svg {
+    color: #39ff14;
+    flex-shrink: 0;
+}
+
+.logoutButton {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #39ff14;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.logoutButton:hover {
+    background-color: white;
+}

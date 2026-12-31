@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.loginContainer {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, black, #333);
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    padding: 100px;
+}
+
+.loginCard {
+    width: 420px;
+    padding: 40px 35px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.loginIcon {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+}
+
+.loginIcon span {
+    font-size: 35px;
+}
+
+.loginCard h2 {
+    text-align: center;
+    color: black;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.loginSubtitle {
+    text-align: center;
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.inputGroup {
+    margin-bottom: 22px;
+}
+
+.inputGroup label {
+    display: block;
+    color: #222;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.inputGroup input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.inputGroup input:focus {
+    border-color: green;
+    box-shadow: 0 0 8px rgba(0, 128, 0, 0.25);
+}
+
+.inputGroup input::placeholder {
+    color: #aaa;
+}
+
+.loginOptions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 0 25px;
+    font-size: 13px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #666;
+}
+
+.remember input {
+    accent-color: green;
+}
+
+.loginOptions a {
+    color: green;
+    text-decoration: none;
+}
+
+.loginOptions a:hover {
+    text-decoration: underline;
+}
+
+.loginBtn {
+    width: 100%;
+    padding: 14px;
+    background: green;
+    border: none;
+    border-radius: 9px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.loginBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(0, 128, 0, 0.4);
+}
+
+.registerLink {
+    text-align: center;
+    margin-top: 25px;
+    color: #777;
+    font-size: 14px;
+}
+.loginContainer {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+.loginCard {
+    animation: cardAppear 0.7s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
