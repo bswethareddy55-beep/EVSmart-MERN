@@ -176,29 +176,34 @@ Open the local URL displayed by Vite, usually:
 
 The frontend communicates with the backend through REST APIs.
 
-## 8. Screenshots and Demonstration
+## Application Screenshots
 
-Add screenshots of the actual application inside the `screenshots` folder.
+### 1. Home Page
+![EVSmart Home Page](Screenshots/Home.png)
 
-### Home Page
+### 2. Login Page
+![Login Page](Screenshots/Login.png)
 
-![Home Page](screenshots/home.png)
+### 3. Registration Page
+![Registration Page](Screenshots/Register.png)
 
-### Dashboard
+### 4. Dashboard
+![Dashboard](Screenshots/Dashboard.png)
 
-![Dashboard](screenshots/dashboard.png)
+### 5. Battery Management
+![Battery Management](Screenshots/Batteries.png)
 
-### Stations Page
+### 6. Stations Page
+![Stations Page](Screenshots/Stations.png)
 
-![Stations](screenshots/stations.png)
+### 7. Station Details
+![Station Details](Screenshots/StationDetails.png)
 
-### Battery Management
+### 8. Features Page
+![Features](Screenshots/Features.png)
 
-![Batteries](screenshots/batteries.png)
-
-### Reservation History
-
-![History](screenshots/history.png)
+### 9. Reservation History
+![Reservation History](Screenshots/History.png)
 
 **Project Repository:**  
 https://github.com/bswethareddy55-beep/EVSmart-MERN
